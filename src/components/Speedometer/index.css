@@ -1,0 +1,47 @@
+/* Write your CSS here */
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.bg {
+  background-color: #07080c;
+  font-family: Roboto;
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+img {
+  height: 350px;
+  margin-bottom: 20px;
+}
+h1 {
+  font-style: italic;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+p {
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+  background-color: #0b69ff;
+  color: #ffff;
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  margin-right: 35px;
+  width: 120px;
+}
